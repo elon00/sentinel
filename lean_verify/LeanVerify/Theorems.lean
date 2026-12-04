@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms sentinel_reentrancy_blocked
+#print axioms sentinel_underpaid_rejected
+#print axioms sentinel_zero_owner_rejected
+#print axioms sentinel_mint_preserves_cap
+#print axioms sentinel_mint_conserves_supply_diff
+end LeanVerify
